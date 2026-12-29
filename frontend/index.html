@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f7f2" />
+    <meta name="description" content="A friendly, five-question quiz to practice Python fundamentals." />
+    <title>Python, one step at a time — PyPractice</title>
+    <link rel="stylesheet" href="/frontend/styles.css" />
+    <script src="/frontend/app.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="/frontend/" aria-label="PyPractice home">
+          <span class="brand-mark" aria-hidden="true">py</span>
+          <span>PyPractice</span>
+        </a>
+        <div class="api-status" id="api-status" data-state="loading" role="status">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="api-status-label">Connecting to quiz</span>
+        </div>
+      </header>
+
+      <main>
+        <section class="intro" aria-labelledby="page-title">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> PYTHON FUNDAMENTALS · QUICK QUIZ</p>
+            <h1 id="page-title">Small steps.<br /><span>Solid Python.</span></h1>
+          </div>
+          <p class="intro-copy">A little practice goes a long way. Pick an answer, learn as you go, and build your confidence one question at a time.</p>
+        </section>
+
+        <section class="quiz-layout" aria-label="Python quiz">
+          <div class="quiz-card">
+            <div class="card-heading">
+              <p class="question-number" id="question-number">GETTING READY</p>
+              <button class="text-button" id="restart-button" type="button" hidden>Start over <span aria-hidden="true">↻</span></button>
+            </div>
+
+            <div class="progress-track" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-track">
+              <div class="progress-fill" id="progress-fill"></div>
+            </div>
+
+            <div class="question-content" aria-live="polite">
+              <p class="question-kicker" id="question-kicker">JUST A MOMENT</p>
+              <h2 id="question-text">Loading your quiz…</h2>
+              <div class="answer-list" id="answer-list"></div>
+              <p class="feedback" id="feedback" role="status" hidden></p>
+              <button class="next-button" id="next-button" type="button" hidden>
+                Next question <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </div>
+
+          <aside class="session-card" aria-label="Quiz session score">
+            <div class="session-orbit orbit-one" aria-hidden="true"></div>
+            <div class="session-orbit orbit-two" aria-hidden="true"></div>
+            <div class="session-card-content">
+              <p class="session-label">YOUR SESSION</p>
+              <p class="score-caption">Correct answers</p>
+              <p class="score-value"><span id="score-value">0</span><span class="score-divider">/</span><span class="score-total" id="score-total">5</span></p>
+              <div class="session-rule"></div>
+              <p class="answered-label">Questions answered</p>
+              <p class="answered-value" id="answered-value">0 of 5</p>
+              <p class="session-note"><span aria-hidden="true">✳</span> Take your time. Every answer is a chance to learn.</p>
+            </div>
+          </aside>
+        </section>
+      </main>
+
+      <footer class="page-footer">
+        <span>Made for curious minds.</span>
+        <span>Keep going — you’re doing great.</span>
+      </footer>
+    </div>
+  </body>
+</html>
